@@ -1,0 +1,51 @@
+
+{% extends "admin_base.html" %}
+
+{% block title %}{{ judul_halaman }}{% endblock %}
+
+{% block content %}
+<header class="admin-nav">
+    <strong>{{ judul_halaman }}</strong>
+    <a href="{{ url_for('dashboard') }}" class="btn btn-garis btn-kecil">← Kembali</a>
+</header>
+
+<main class="admin-isi">
+    <form method="POST" enctype="multipart/form-data" class="form-box">
+        <label for="judul">Judul *</label>
+        <input type="text" id="judul" name="judul" maxlength="100"
+               value="{{ data.judul }}" required>
+
+        <label for="deskripsi">Deskripsi *</label>
+        <textarea id="deskripsi" name="deskripsi" rows="5" required>{{ data.deskripsi }}</textarea>
+
+        <label for="kategori">Kategori</label>
+        <input type="text" id="kategori" name="kategori" maxlength="50"
+               value="{{ data.kategori }}">
+
+        <label for="status">Status</label>
+        <select id="status" name="status">
+            <option value="completed" {% if data.status == 'completed' %}selected{% endif %}>Completed</option>
+            <option value="progress" {% if data.status == 'progress' %}selected{% endif %}>In Progress</option>
+            <option value="concept" {% if data.status == 'concept' %}selected{% endif %}>Concept</option>
+        </select>
+
+        <label for="gambar">Upload gambar project</label>
+        <input type="file" id="gambar" name="gambar"
+               accept=".png,.jpg,.jpeg,.webp,.gif">
+
+        {% if data.gambar %}
+        <small>Gambar saat ini: {{ data.gambar }}</small>
+        {% endif %}
+
+        <label for="tag">Tag</label>
+        <input type="text" id="tag" name="tag" maxlength="100"
+               value="{{ data.tag }}">
+
+        <label for="link">Link (opsional)</label>
+        <input type="url" id="link" name="link" maxlength="200"
+               value="{{ data.link }}">
+
+        <button type="submit" class="btn btn-emas">SIMPAN</button>
+    </form>
+</main>
+{% endblock %}

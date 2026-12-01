@@ -1,0 +1,407 @@
+{% extends "base.html" %}
+
+{% block title %}Beranda | Portofolio{% endblock %}
+
+{% block content %}
+<section id="home" class="hero">
+    <div class="meta">
+        <span>Call Me Gugunnn</span>
+        <span>HEI THERE</span>
+        <span>DESIGN TO CODE</span>
+    </div>
+
+    <div class="stage">
+        <div class="foto">
+            <img src="{{ url_for('static', filename='img/foto.png') }}" alt="Foto profil">
+        </div>
+
+        <h1 class="judul">
+            <span class="l1">Artist</span>
+            <span class="l2">turned</span>
+            <span class="l3">Engineer</span>
+        </h1>
+
+        <span class="label l-putih">▲ Backend</span>
+        <span class="label l-emas">▲ Flask</span>
+        <span class="label l-biru">▲ Database</span>
+        <span class="label l-merah">▲ Responsive</span>
+        <span class="tulisan-tangan">Python &amp; Flask</span>
+    </div>
+
+    <p class="tagline">I AM MUHAMAD RIZKI GUNAWAN</p>
+    <p class="desk">Aspiring Full Stack Web Developer | Documenting my journey from pixels to code.</p>
+
+    <div class="aksi">
+        <a href="#project" class="btn btn-garis">EXPLORE MY WORK ↓</a>
+        <a href="#kontak" class="btn btn-emas">LET'S WORK TOGETHER ↗</a>
+        <a href="#kontak" class="btn btn-hijau">CONTACT</a>
+    </div>
+</section>
+
+<section id="tentang" class="section">
+    <p class="nomor reveal">TENTANG</p>
+    <div class="tentang">
+        <h2 class="pernyataan reveal">
+            Saya <mark>Muhamad Rizki Gunawan</mark>, mahasiswa <mark>Teknik Informatika</mark>Universitas Nahdlatul Ulama Yogyakarta,
+            asal saya dari <mark>Bogor, Jawa Barat</mark>. saya memiliki ketertarikan pada
+            <mark>dunia pengembangan web</mark> dan <mark>teknologi</mark>, dan
+            khususnya dalam membangun website yang <mark>rapi</mark>, <mark>cepat</mark>, <mark>responsif</mark> dan mudah digunakan.
+        </h2>
+
+        <div class="statistik reveal">
+            <div class="stat">
+                <div class="stat-label"><span>Dev Jurney</span></div>
+                <strong class="stat-angka">1,5<em>+</em></strong>
+            </div>
+            <div class="stat">
+                <div class="stat-label"><span>Completed Projects</span></div>
+                <strong class="stat-angka">3<em>+</em></strong>
+            </div>
+            <div class="stat">
+                <div class="stat-label"><span>Core Technologies</span></div>
+                <strong class="stat-angka">5<em>+</em></strong>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="pendidikan" class="section">
+    <p class="nomor reveal">PENDIDIKAN</p>
+    <h2 class="reveal">ACADEMIC Background</h2>
+    <div class="riwayat">
+        <article class="baris reveal">
+            <div class="baris-meta">
+                <span class="no">NO. 01</span>
+                <span class="periode">2025 – Sekarang</span>
+            </div>
+            <div class="baris-isi">
+                <h3>Universitas Nahdlatul Ulama</h3>
+                <p class="sub"><mark>S1 Teknik Informatika</mark></p>
+                <p>Menempuh pendidikan di bidang Informatika dengan fokus mempelajari pemrograman, pengembangan web, pengelolaan basis data, serta dasar-dasar teknologi informasi. Selama perkuliahan, saya juga mengembangkan kemampuan melalui praktikum dan berbagai proyek pengembangan aplikasi.</p>
+            </div>
+        </article>
+        <article class="baris reveal">
+            <div class="baris-meta">
+                <span class="no">NO. 02</span>
+                <span class="periode">2021 – 2024</span>
+            </div>
+            <div class="baris-isi">
+                <h3>SMA Plus Al-Mu'in</h3>
+                <p class="sub"><mark>Jurusan IPA</mark></p>
+                <p>Melanjutkan pendidikan menengah atas di lingkungan pondok pesantren dengan mengembangkan kemampuan akademik, tanggung jawab, kedisiplinan, serta kemandirian sebagai bekal untuk melanjutkan pendidikan ke jenjang perguruan tinggi.</p>
+            </div>
+        </article>
+        <article class="baris reveal">
+            <div class="baris-meta">
+                <span class="no">NO. 03</span>
+                <span class="periode">2018 – 2021</span>
+            </div>
+            <div class="baris-isi">
+                <h3>SMP Plus Al-Mu'in</h3>
+                <p class="sub"><mark>Sekolah Menengah Pertama</mark></p>
+                <p>Menempuh pendidikan menengah pertama yang dipadukan dengan kehidupan di lingkungan pondok pesantren. Pada masa ini, saya mulai membangun kedisiplinan, kemandirian, serta memperdalam pengetahuan akademik dan keagamaan.</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+
+<section id="pengalaman" class="section">
+    <p class="nomor reveal">PENGALAMAN</p>
+    <h2 class="reveal">EXPERIENCE</h2>
+
+    <div class="riwayat">
+
+        <!-- PENGALAMAN ORGANISASI -->
+        <h3 class="subjudul-pengalaman reveal">01 / ORGANIZATIONAL EXPERIENCE</h3>
+
+        <article class="baris reveal">
+            <div class="baris-meta">
+                <span class="no">NO. 01</span>
+                <span class="periode">2024 – 2025</span>
+            </div>
+            <div class="baris-isi">
+                <h3>Ketua Pengurus Pondok (Rois)</h3>
+                <p class="sub"><mark>Pondok Pesantren Al-Mu'in</mark></p>
+                <ul class="poin">
+                    <li>Memimpin dan mengoordinasikan anggota pengurus pondok.</li>
+                    <li>Mengawasi program kerja serta bertanggung jawab atas kelancaran kegiatan dan kedisiplinan santri.</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="baris reveal">
+            <div class="baris-meta">
+                <span class="no">NO. 02</span>
+                <span class="periode">2022 – 2024</span>
+            </div>
+            <div class="baris-isi">
+                <h3>Bagian Pendidikan Pondok</h3>
+                <p class="sub"><mark>Pondok Pesantren Al-Mu'in</mark></p>
+                <ul class="poin">
+                    <li>Mengelola dan membantu mengoordinasikan kegiatan pendidikan serta pembelajaran santri.</li>
+                    <li>Mendukung terciptanya lingkungan belajar yang tertib dan disiplin.</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="baris reveal">
+            <div class="baris-meta">
+                <span class="no">NO. 03</span>
+                <span class="periode">2022</span>
+            </div>
+            <div class="baris-isi">
+                <h3>Bagian Media Pondok</h3>
+                <p class="sub"><mark>Pondok Pesantren Al-Mu'in</mark></p>
+                <ul class="poin">
+                    <li>Membantu dokumentasi dan publikasi kegiatan pondok.</li>
+                    <li>Mengelola kebutuhan media informasi serta konten visual kegiatan.</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- PENGALAMAN KEPANITIAAN -->
+        <h3 class="subjudul-pengalaman reveal">02 / COMMITTEE EXPERIENCE</h3>
+
+        <article class="baris reveal">
+            <div class="baris-meta">
+                <span class="no">NO. 04</span>
+                <span class="periode">2026</span>
+            </div>
+            <div class="baris-isi">
+                <h3>Panitia Haul Mbah Nur Iman Mlangi</h3>
+                <p class="sub"><mark>Divisi Media</mark></p>
+                <ul class="poin">
+                    <li>Membantu dokumentasi dan publikasi kegiatan haul.</li>
+                    <li>Mendukung kebutuhan media visual dan penyampaian informasi acara.</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="baris reveal">
+            <div class="baris-meta">
+                <span class="no">NO. 05</span>
+                <span class="periode">2023 – 2024</span>
+            </div>
+            <div class="baris-isi">
+                <h3>Panitia Haul Pondok Pesantren Al-Mu'in</h3>
+                <p class="sub"><mark>Divisi Media</mark></p>
+                <ul class="poin">
+                    <li>Berpartisipasi dalam dokumentasi dan publikasi kegiatan haul.</li>
+                    <li>Mendukung kebutuhan media acara serta bekerja sama dengan anggota panitia.</li>
+                </ul>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+<section id="skill" class="section">
+    <p class="nomor reveal">SKILL</p>
+    <h2 class="reveal">Keahlian</h2>
+
+    <div class="toolkit-head reveal">
+        <span>Tech stack &amp; tingkat penguasaan</span>
+        <span>[ 10 TOOLS ]</span>
+    </div>
+
+    <div class="cincin-grid">
+
+        <!-- Python -->
+        <div class="cincin reveal" style="--lv: 70; --c: var(--biru)">
+            <div class="cincin-lingkar">
+                <svg viewBox="0 0 80 80" aria-hidden="true">
+                    <circle class="trek" cx="40" cy="40" r="34" pathLength="100"/>
+                    <circle class="isi" cx="40" cy="40" r="34" pathLength="100"/>
+                </svg>
+                <span class="singkat">Py</span>
+            </div>
+            <p class="nama">Python</p>
+            <p class="persen">70%</p>
+        </div>
+
+        <!-- Flask -->
+        <div class="cincin reveal" style="--lv: 90; --c: var(--emas)">
+            <div class="cincin-lingkar">
+                <svg viewBox="0 0 80 80" aria-hidden="true">
+                    <circle class="trek" cx="40" cy="40" r="34" pathLength="100"/>
+                    <circle class="isi" cx="40" cy="40" r="34" pathLength="100"/>
+                </svg>
+                <span class="singkat">Fl</span>
+            </div>
+            <p class="nama">Flask</p>
+            <p class="persen">90%</p>
+        </div>
+
+        <!-- JavaScript -->
+        <div class="cincin reveal" style="--lv: 65; --c: var(--ungu)">
+            <div class="cincin-lingkar">
+                <svg viewBox="0 0 80 80" aria-hidden="true">
+                    <circle class="trek" cx="40" cy="40" r="34" pathLength="100"/>
+                    <circle class="isi" cx="40" cy="40" r="34" pathLength="100"/>
+                </svg>
+                <span class="singkat">Js</span>
+            </div>
+            <p class="nama">JavaScript</p>
+            <p class="persen">65%</p>
+        </div>
+
+        <!-- HTML & CSS -->
+        <div class="cincin reveal" style="--lv: 70; --c: var(--merah)">
+            <div class="cincin-lingkar">
+                <svg viewBox="0 0 80 80" aria-hidden="true">
+                    <circle class="trek" cx="40" cy="40" r="34" pathLength="100"/>
+                    <circle class="isi" cx="40" cy="40" r="34" pathLength="100"/>
+                </svg>
+                <span class="singkat">Hc</span>
+            </div>
+            <p class="nama">HTML &amp; CSS</p>
+            <p class="persen">70%</p>
+        </div>
+
+        <!-- Bootstrap -->
+        <div class="cincin reveal" style="--lv: 45; --c: var(--ungu)">
+            <div class="cincin-lingkar">
+                <svg viewBox="0 0 80 80" aria-hidden="true">
+                    <circle class="trek" cx="40" cy="40" r="34" pathLength="100"/>
+                    <circle class="isi" cx="40" cy="40" r="34" pathLength="100"/>
+                </svg>
+                <span class="singkat">Bs</span>
+            </div>
+            <p class="nama">Bootstrap</p>
+            <p class="persen">45%</p>
+        </div>
+
+        <!-- MySQL -->
+        <div class="cincin reveal" style="--lv: 65; --c: var(--hijau)">
+            <div class="cincin-lingkar">
+                <svg viewBox="0 0 80 80" aria-hidden="true">
+                    <circle class="trek" cx="40" cy="40" r="34" pathLength="100"/>
+                    <circle class="isi" cx="40" cy="40" r="34" pathLength="100"/>
+                </svg>
+                <span class="singkat">My</span>
+            </div>
+            <p class="nama">MySQL / SQL</p>
+            <p class="persen">65%</p>
+        </div>
+
+        <!-- Git & GitHub -->
+        <div class="cincin reveal" style="--lv: 70; --c: var(--emas)">
+            <div class="cincin-lingkar">
+                <svg viewBox="0 0 80 80" aria-hidden="true">
+                    <circle class="trek" cx="40" cy="40" r="34" pathLength="100"/>
+                    <circle class="isi" cx="40" cy="40" r="34" pathLength="100"/>
+                </svg>
+                <span class="singkat">Gh</span>
+            </div>
+            <p class="nama">Git &amp; GitHub</p>
+            <p class="persen">70%</p>
+        </div>
+
+        <!-- Figma -->
+        <div class="cincin reveal" style="--lv: 60; --c: var(--merah)">
+            <div class="cincin-lingkar">
+                <svg viewBox="0 0 80 80" aria-hidden="true">
+                    <circle class="trek" cx="40" cy="40" r="34" pathLength="100"/>
+                    <circle class="isi" cx="40" cy="40" r="34" pathLength="100"/>
+                </svg>
+                <span class="singkat">Fi</span>
+            </div>
+            <p class="nama">Figma</p>
+            <p class="persen">60%</p>
+        </div>
+
+        <!-- Canva -->
+        <div class="cincin reveal" style="--lv: 70; --c: var(--biru)">
+            <div class="cincin-lingkar">
+                <svg viewBox="0 0 80 80" aria-hidden="true">
+                    <circle class="trek" cx="40" cy="40" r="34" pathLength="100"/>
+                    <circle class="isi" cx="40" cy="40" r="34" pathLength="100"/>
+                </svg>
+                <span class="singkat">Ca</span>
+            </div>
+            <p class="nama">Canva</p>
+            <p class="persen">70%</p>
+        </div>
+
+        <!-- Adobe Lightroom -->
+        <div class="cincin reveal" style="--lv: 70; --c: var(--hijau)">
+            <div class="cincin-lingkar">
+                <svg viewBox="0 0 80 80" aria-hidden="true">
+                    <circle class="trek" cx="40" cy="40" r="34" pathLength="100"/>
+                    <circle class="isi" cx="40" cy="40" r="34" pathLength="100"/>
+                </svg>
+                <span class="singkat">Lr</span>
+            </div>
+            <p class="nama">Lightroom</p>
+            <p class="persen">70%</p>
+        </div>
+
+    </div>
+</section>
+
+
+
+<section id="project" class="section">
+    <p class="nomor reveal">PROJECT</p>
+    <h2 class="reveal">Selected Works</h2>
+
+    <div class="toolkit-head reveal">
+        <span>Beberapa karya dan proyek yang pernah dibuat</span>
+        <span>[ {{ '%02d'|format(projects|length) }} PROJECTS ]</span>
+    </div>
+
+    {% set label_status = {'completed': 'COMPLETED', 'progress': 'IN PROGRESS', 'concept': 'CONCEPT'} %}
+
+    {% if projects %}
+    <div class="project-grid">
+        {% for p in projects %}
+        {% set st = p.status or 'completed' %}
+        <article class="project-card reveal">
+            <div class="project-image">
+                {% if p.gambar %}
+                <img src="{{ url_for('static', filename='img/' ~ p.gambar) }}" alt="{{ p.judul }}">
+                {% endif %}
+                <span class="project-status {{ st if st != 'completed' else '' }}">{{ label_status[st] }}</span>
+            </div>
+            <div class="project-info">
+                <p class="project-number">{{ '%02d'|format(loop.index) }}{% if p.kategori %} / {{ p.kategori|upper }}{% endif %}</p>
+                <h3>{{ p.judul }}</h3>
+                <p>{{ p.deskripsi }}</p>
+
+                {% if p.daftar_tag %}
+                <div class="project-tech">
+                    {% for t in p.daftar_tag %}
+                    <span>{{ t }}</span>
+                    {% endfor %}
+                </div>
+                {% endif %}
+
+                {% if p.link %}
+                <a href="{{ p.link }}" target="_blank" rel="noopener noreferrer"
+                   class="btn btn-garis btn-kecil">Lihat Project ↗</a>
+                {% endif %}
+            </div>
+        </article>
+        {% endfor %}
+    </div>
+    {% else %}
+    <p class="kosong reveal">Belum ada project yang ditampilkan.</p>
+    {% endif %}
+</section>
+
+
+<section id="kontak" class="section">
+    <div class="kontak reveal">
+        <p class="nomor">CONTACT</p>
+        <h2>LET'S WORK Together</h2>
+        <p class="desk">Got an idea you want to bring to the web? Drop me a message and let’s talk.</p>
+        <div class="aksi">
+            <a href="mailto:Riskyg08@gmail.com" class="btn btn-emas">KIRIM EMAIL ↗</a>
+            <a href="https://github.com/GugunnN4" class="btn btn-garis">GITHUB</a>
+            <a href="https://www.instagram.com/_ezrynnn4" class="btn btn-garis">INSTAGRAM</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

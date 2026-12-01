@@ -1,0 +1,21 @@
+{% extends "admin_base.html" %}
+
+{% block title %}Login Admin{% endblock %}
+
+{% block content %}
+<main class="login-wrap">
+    <form method="POST" class="login-box">
+        <p class="nomor">ADMIN</p>
+        <h1>Masuk</h1>
+
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" required autofocus>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required>
+
+        <button type="submit" class="btn btn-emas">LOGIN</button>
+        <a href="{{ url_for('home') }}" class="kembali">← Kembali ke website</a>
+    </form>
+</main>
+{% endblock %}

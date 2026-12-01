@@ -1,0 +1,67 @@
+{% extends "admin_base.html" %}
+
+{% block title %}Dasbor Admin{% endblock %}
+
+{% block content %}
+<header class="admin-nav">
+    <strong>Dasbor Admin</strong>
+    <div class="admin-aksi">
+        <a href="{{ url_for('home') }}" class="btn btn-garis btn-kecil">Lihat Website</a>
+        <form method="POST" action="{{ url_for('logout') }}">
+            <button type="submit" class="btn btn-emas btn-kecil">LOGOUT</button>
+        </form>
+    </div>
+</header>
+
+<main class="admin-isi">
+    <p class="nomor">SELAMAT DATANG</p>
+    <h1>Halo, {{ current_user.username }}</h1>
+
+    <div class="stat-grid">
+        <div class="kartu">
+            <p class="nomor">TOTAL PROJECT</p>
+            <h2 class="angka">{{ projects|length }}</h2>
+        </div>
+    </div>
+
+    <div class="judul-tabel">
+        <h2>Daftar Project</h2>
+        <a href="{{ url_for('tambah_project') }}" class="btn btn-emas btn-kecil">+ TAMBAH PROJECT</a>
+    </div>
+
+    {% if projects %}
+    <div class="tabel-wrap">
+        <table class="tabel">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Judul</th>
+                    <th>Tag</th>
+                    <th>Dibuat</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for p in projects %}
+                <tr>
+                    <td>{{ loop.index }}</td>
+                    <td>{{ p.judul }}</td>
+                    <td>{{ p.tag or "-" }}</td>
+                    <td>{{ p.dibuat.strftime("%d %b %Y") }}</td>
+                    <td class="aksi-tabel">
+                        <a href="{{ url_for('edit_project', id=p.id) }}" class="btn btn-garis btn-kecil">Edit</a>
+                        <form method="POST" action="{{ url_for('hapus_project', id=p.id) }}"
+                              onsubmit="return confirm('Hapus project &quot;{{ p.judul }}&quot;?');">
+                            <button type="submit" class="btn btn-bahaya btn-kecil">Hapus</button>
+                        </form>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% else %}
+    <p class="catatan">Belum ada project. Klik "+ TAMBAH PROJECT" buat mulai.</p>
+    {% endif %}
+</main>
+{% endblock %}
