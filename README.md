@@ -23,9 +23,15 @@ Dibuat sebagai tugas UTS Praktikum Pemrograman Web.
 - Melihat daftar project (Read).
 - Mengubah informasi project (Update).
 - Menghapus project (Delete).
-- Upload dan mengganti gambar project.
+- Upload dan mengganti gambar project (format PNG, JPG, JPEG, WEBP, GIF, maksimal 5 MB; nama file diacak otomatis).
 - Validasi input di sisi server.
 - Password disimpan dalam bentuk hash.
+- Halaman admin dilindungi menggunakan `@login_required`.
+- Penghapusan dan logout hanya melalui method POST.
+- Nama file upload diacak dan ekstensinya dibatasi.
+- Output template di-escape otomatis oleh Jinja2.
+
+> **Catatan:** Data project bersifat dinamis karena dikelola melalui database dan dashboard admin. Bagian profil, pendidikan, pengalaman, dan keahlian berupa konten statis di `templates/index.html`.
 
 ## Teknologi
 
@@ -46,8 +52,6 @@ Website-portofolio-UTS-Semester-3/
 ├── buat_admin.py
 ├── requirements.txt
 ├── README.md
-├── instance/
-│   └── portofolio.db
 ├── templates/
 │   ├── base.html
 │   ├── index.html
@@ -58,12 +62,14 @@ Website-portofolio-UTS-Semester-3/
 └── static/
     ├── css/
     │   └── style.css
+    ├── js/
+    │   └── script.js
     └── img/
         ├── foto profil
         └── gambar project
 ```
 
-*Catatan: Database SQLite dibuat otomatis ketika aplikasi pertama kali dijalankan. File database tidak perlu dimasukkan ke repository GitHub.*
+*Catatan: Database SQLite dibuat otomatis ketika aplikasi pertama kali dijalankan. File database tidak dimasukkan ke repository GitHub.*
 
 ## Cara Menjalankan di Komputer Sendiri
 
@@ -121,6 +127,7 @@ python app.py
 |---|---|---|
 | `/` | Halaman portofolio | Publik |
 | `/login` | Form login admin | Publik |
+| `/logout` | Keluar dari sesi (POST) | Admin |
 | `/admin` | Dashboard dan daftar project | Admin |
 | `/admin/project/tambah` | Menambahkan project | Admin |
 | `/admin/project/<id>/edit` | Mengubah project | Admin |
@@ -140,7 +147,7 @@ https://rizkigunawan.pythonanywhere.com
 
 ## Sumber dan Kredit
 
-- Referensi desain tampilan: Behance.
+- Referensi desain tampilan: [Karya di Behance](https://www.behance.net/gallery/258736883/UI-UX-PORTFOLIO). Hanya gaya visual yang dijadikan inspirasi; seluruh kode, teks, foto, dan konten dibuat sendiri.
 - Google Fonts: Unbounded, Playfair Display, JetBrains Mono, Caveat, dan Inter.
 - Seluruh kode dan pengembangan website dikerjakan untuk kebutuhan tugas praktikum.
 
@@ -149,4 +156,4 @@ https://rizkigunawan.pythonanywhere.com
 **Muhamad Rizki Gunawan**
 
 Program Studi Informatika  
-Universitas Nahdlatul Ulama Yogyakarta.     
+Universitas Nahdlatul Ulama Yogyakarta.
